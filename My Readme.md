@@ -1,3 +1,4 @@
+<img width="1433" height="845" alt="quality_audit_dashboard" src="https://github.com/user-attachments/assets/b26c8a90-76a0-4ffa-adf4-6ebb1f874fcc" />
 # Quality Audit Analysis | Power BI & Excel
 
 ![Quality Audit Dashboard](screenshots/quality_audit_dashboard.png)
