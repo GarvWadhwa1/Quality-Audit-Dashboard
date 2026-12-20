@@ -1,7 +1,6 @@
-<img width="1433" height="845" alt="quality_audit_dashboard" src="https://github.com/user-attachments/assets/107c0e06-a8a4-4e1a-acf1-a0ebe68b7892" />
 # Quality Audit Analysis | Power BI & Excel
 
-![Quality Audit Dashboard](screenshots/quality_audit_dashboard.png)
+<img alt="Quality Audit Dashboard" src="https://github.com/user-attachments/assets/b26c8a90-76a0-4ffa-adf4-6ebb1f874fcc" />
 
 ## Project Overview
 This project analyzes quality audit data to understand defect levels, fatal errors, sampling coverage, and quality performance across employees, supervisors, auditors, work locations, and months. The data was combined and checked in **Excel**, and the analysis and dashboard were built in **Power BI**.
